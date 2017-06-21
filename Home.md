@@ -5,7 +5,9 @@ https://github.com/tobykurien/NSA_b_gone
 NSA_b_gone - A Linux shell script to improve your privacy online.
 Shell Script Security - Apple Developer
 https://developer.apple.com/.../ShellScripting/ShellScriptSecurity/ShellScriptSecurity.h...
-Many programmers ignore shell script security under the assumption that anything an attacker can do ... Shell scripts running as CGI scripts on a web server take input from the network. ...... Terms of Use | Privacy Policy | Updated: 2014-03-10.
+Many programmers ignore shell script security under the assumption that anything an attacker can do ... 
+
+Shell scripts running as CGI scripts on a web server take input from the network. ...... Terms of Use | Privacy Policy | Updated: 2014-03-10.
 Security and Privacy in Mobile Information and Communication ...
 https://books.google.com/books?isbn=3642175023
 Andreas U. Schmidt, ‎Giovanni Russello, ‎Antonio Lioy - 2010 - ‎Computers
