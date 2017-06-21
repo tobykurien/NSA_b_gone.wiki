@@ -1,4 +1,4 @@
-Welcome to the NSA_b_gone wiki!
+## Welcome to the NSA_b_gone wiki!
 
 GitHub - tobykurien/NSA_b_gone: A Linux shell script to improve your ...
 https://github.com/tobykurien/NSA_b_gone
